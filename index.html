@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>KENN presskit</title>
+<meta name="claude:search" content="Presskit online dei KENN, band noise e post-punk di Bologna. Si ascoltano i cinque pezzi della demo, si guarda un video dal vivo e si trovano formazione, foto e contatti per il booking. Sfondo rosa, cornice nera, foto in bianco e nero.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="KENN, band noise/post-punk di Bologna. Demo, video dal vivo e contatti booking.">
+<meta property="og:title" content="KENN">
+<meta property="og:description" content="Band noise/post-punk di Bologna. Demo, video dal vivo e contatti booking.">
+<meta name="theme-color" content="#ebcdd0">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--pink:#ebcdd0;--ink:#121416;--gap:clamp(20px,3.4vw,40px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--pink);color:var(--ink);font:17px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+.frame{margin:clamp(8px,1.2vw,14px);border:7px solid var(--ink)}
+main{max-width:1080px;margin:0 auto;padding:clamp(16px,3vw,32px) clamp(14px,3vw,32px) var(--gap)}
+h1,h2,p{margin:0}
+h2{font-size:22px;line-height:1.25;font-weight:800;margin-bottom:10px}
+img,video{display:block;width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+section{margin-top:clamp(36px,6vw,64px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="frame"><main>
+
+<style>
+.logo{width:min(100%,660px);margin:0 auto clamp(14px,2.4vw,28px)}
+.group{aspect-ratio:714/448;object-fit:cover}
+.lineup{display:grid;grid-template-columns:repeat(4,1fr);gap:0 20px;margin:12px 0 0}
+.lineup div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid}
+.lineup dd{margin:0;font-weight:700}
+.bio{margin-top:28px;max-width:46em}
+.bio p+p{margin-top:12px}
+.bio .big{font-size:clamp(21px,2.6vw,26px);line-height:1.25;font-weight:800;letter-spacing:-.01em}
+.bio b{white-space:nowrap}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.jump a{display:flex;align-items:center;min-height:44px;padding:0 18px;border:3px solid;font-weight:700;text-decoration:none}
+.jump a:hover,.jump a:first-child{background:var(--ink);color:var(--pink);border-color:var(--ink)}
+@media(max-width:600px){.lineup{grid-template-columns:1fr 1fr}}
+</style>
+<h1 class="logo"><img src="img/logo.png" width="1300" height="719" alt="KENN"></h1>
+<img class="group" src="img/kenn.jpg" width="1728" height="1136" alt="I quattro KENN visti da vicino con un grandangolo, in bianco e nero">
+<dl class="lineup">
+<div><dt>Voce</dt><dd>Nico</dd></div><div><dt>Chitarra</dt><dd>Fra</dd></div><div><dt>Batteria</dt><dd>Mez</dd></div><div><dt>Basso</dt><dd>Zine</dd></div>
+</dl>
+<div class="bio">
+<p class="big">KENN è una band noise/post-punk di Bologna.</p>
+<p>Suoniamo forte e urliamo canzoni sulle cose che non sappiamo gestire particolarmente bene: i&nbsp;rapporti umani, la solitudine, la rabbia e le aspettative.</p>
+<p>KENN nasce dall'idea di un Ken che, a un certo punto, si rompe il cazzo di essere Ken.<br>Di dover essere all'altezza, di dover piacere, di dover sempre dimostrare qualcosa.</p>
+<p>Il resto lo facciamo sul palco. <b class="big">WE ARE KENN!</b></p>
+</div>
+<nav class="jump"><a href="#demo">Ascolta la demo</a><a href="#video">Guarda il live</a><a href="#booking">Booking</a></nav>
+
+<style>
+.listen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,350px);gap:var(--gap)}
+.listen>div{display:flex;flex-direction:column}
+#tracks{list-style:none;margin:0;padding:0}
+#tracks li{border-bottom:1px solid}
+#tracks button{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:center;width:100%;min-height:58px;padding:0;border:0;background:none;color:inherit;font:600 19px/1.2 Archivo,Arial,sans-serif;text-align:left;cursor:pointer}
+#tracks button:hover span:nth-of-type(1){text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+#tracks svg{width:24px;height:24px;fill:var(--ink)}
+#tracks .time{font-weight:400;font-size:17px;font-variant-numeric:tabular-nums}
+#tracks .on button{font-weight:800}
+#tracks input{display:none;width:100%;height:28px;margin:0 0 8px;appearance:none;-webkit-appearance:none;background:linear-gradient(var(--ink) 0 0) 0 50%/var(--p,0%) 7px no-repeat,linear-gradient(#12141640 0 0) 0 50%/100% 7px no-repeat;cursor:pointer}
+#tracks .on input{display:block}
+#tracks input::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:26px;background:var(--ink)}
+#tracks input::-moz-range-thumb{width:12px;height:26px;border:0;border-radius:0;background:var(--ink)}
+#err{font-weight:600}
+.listen video{aspect-ratio:9/16;background:var(--ink)}
+@media(min-width:721px){#tracks{flex:1;display:flex;flex-direction:column}#tracks li{flex:1;display:flex;flex-direction:column;justify-content:center}#tracks button{flex:1;font-size:clamp(20px,2.3vw,26px)}#tracks li:last-child{border-bottom:0}}
+@media(max-width:720px){.listen{grid-template-columns:1fr}}
+</style>
+<section class="listen" id="demo">
+<div><h2>Demo</h2><ol id="tracks"></ol><p id="err" role="status"></p></div>
+<div id="video"><h2>Live @ Villa Pini 2026</h2><video id="v" controls playsinline preload="none" poster="img/video.jpg" src="live.mp4" width="720" height="1280"></video></div>
+</section>
+
+<section><img loading="lazy" src="img/live.jpg" width="1950" height="1300" alt="KENN dal vivo: Nico alla voce, Zine al basso e Fra alla chitarra"></section>
+
+<style>
+.end{display:grid;grid-template-columns:3fr 2fr;gap:var(--gap)}
+.contact{display:flex;flex-direction:column;justify-content:center;gap:34px}
+.contact h2{margin-bottom:4px}
+.contact a{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-size:clamp(23px,3.4vw,38px);line-height:1.2;font-weight:800;letter-spacing:-.02em;text-decoration:none}
+.contact a:hover span{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.contact svg{flex:none;width:32px;height:32px;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.contact a[hidden]{display:none}.contact .pdf{font-size:17px;letter-spacing:0;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.ken{aspect-ratio:337/398;object-fit:cover}
+@media(max-width:720px){.end{grid-template-columns:1fr}.contact{gap:22px}}
+</style>
+<section class="end" id="booking">
+<div class="contact">
+<div><h2>Booking</h2><a href="mailto:bandkenn@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="M2.5 6l9.5 7 9.5-7"/></svg><span>bandkenn@gmail.com</span></a></div>
+<div><h2>Instagram</h2><a href="https://www.instagram.com/kenn_band/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><path d="M17.3 6.7h.01"/></svg><span>@kenn_band</span></a></div>
+<a class="pdf" id="pdf" href="KENN-presskit.pdf" download hidden>Scarica il presskit in PDF</a>
+</div>
+<img class="ken" loading="lazy" src="img/ken.jpg" width="1010" height="1200" alt="Un bambolotto Ken legato all'asta del microfono">
+</section>
+</main></div>
+
+<script>
+{
+  const songs = [
+    ["GLASSMORNIN", "glassmornin", 180],
+    ["A FATHER", "a-father", 209],
+    ["NORMIE", "normie", 191],
+    ["SURFING", "surfing", 209],
+    ["NOT BARBIE'S KEN", "not-barbies-ken", 200],
+  ];
+  const mmss = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
+  const icon = { play: "M5 3l16 9-16 9z", pause: "M5 3h5v18H5zM14 3h5v18h-5z" };
+  const list = document.getElementById("tracks"), err = document.getElementById("err"), video = document.getElementById("v");
+  const audio = new Audio();
+  audio.preload = "none";
+  let now = -1;
+
+  list.innerHTML = songs.map(([title, , len], i) =>
+    `<li><button id="t${i}" aria-label="Ascolta ${title}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icon.play}"/></svg><span>${title}</span><span class="time">${mmss(len)}</span></button>` +
+    `<input id="s${i}" type="range" min="0" max="${len}" step="1" value="0" aria-label="Posizione in ${title}"></li>`).join("");
+  const rows = [...list.children];
+
+  const draw = () => rows.forEach((li, i) => {
+    const on = i === now, playing = on && !audio.paused, len = songs[i][2], t = on ? audio.currentTime : 0;
+    li.className = on ? "on" : "";
+    li.querySelector("path").setAttribute("d", playing ? icon.pause : icon.play);
+    li.querySelector("button").setAttribute("aria-label", (playing ? "Pausa " : "Ascolta ") + songs[i][0]);
+    li.querySelector(".time").textContent = on ? mmss(t) + " / " + mmss(len) : mmss(len);
+    const bar = li.querySelector("input");
+    bar.value = t;
+    bar.style.setProperty("--p", Math.min(100, t / len * 100) + "%");
+  });
+  const play = i => {
+    if (i !== now) { now = i; audio.src = "audio/" + songs[i][1] + ".mp3"; }
+    err.textContent = "";
+    video.pause();
+    audio.play().catch(e => { if (e.name !== "AbortError") err.textContent = "Il pezzo non parte. Riprova tra un attimo."; });
+  };
+  rows.forEach((li, i) => {
+    li.querySelector("button").addEventListener("click", () => i === now && !audio.paused ? audio.pause() : play(i));
+    li.querySelector("input").addEventListener("input", e => { audio.currentTime = +e.target.value; draw(); });
+  });
+  for (const ev of ["play", "pause", "timeupdate"]) audio.addEventListener(ev, draw);
+  audio.addEventListener("ended", () => { if (now < songs.length - 1) play(now + 1); });
+  video.addEventListener("play", () => audio.pause());
+  // Il PDF si scarica solo dal sito vero, non dall'anteprima dentro un'altra pagina
+  if (self === top) document.getElementById("pdf").hidden = false;
+}
+</script>
+</body>
+</html>
